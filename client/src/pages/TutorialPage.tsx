@@ -99,6 +99,7 @@ export default function TutorialPage() {
 
       {activeLesson ? (
         <LessonPlayer
+          key={activeLesson.id}
           lesson={activeLesson}
           onBackToCourse={handleBackToCourse}
           onLessonComplete={handleLessonComplete}

@@ -187,7 +187,7 @@ export default function SpeedTestPage() {
     [save, selectedDuration, activeLanguage.code]
   );
 
-  const { typedText, stats, activeCode, activeKey, isShiftActive, handleKeyDown, handleKeyUp, reset } =
+  const { typedText, stats, activeCode, activeKey, isShiftActive, tamil99State, handleKeyDown, handleKeyUp, reset } =
     useInputEngine({
       targetText,
       layout: activeLanguage.layout,
@@ -200,8 +200,8 @@ export default function SpeedTestPage() {
 
   // Next expected key guidance
   const nextGuidance = useMemo(() => {
-    return getNextTamil99Keystroke(targetText, typedText);
-  }, [targetText, typedText]);
+    return getNextTamil99Keystroke(targetText, typedText, tamil99State);
+  }, [targetText, typedText, tamil99State]);
 
   // Precision Character comparison
   const targetGraphemes = useMemo(() => splitGraphemes(targetText), [targetText]);
