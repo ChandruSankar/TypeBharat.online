@@ -67,6 +67,7 @@ export const en = {
     dashboard: 'Dashboard',
     privacy: 'Privacy Policy',
     github: 'GitHub',
+    buyMeAChai: 'Buy me a chai',
   },
   home: {
     advisoryPrefix: 'Desktop Notice: ',
@@ -396,6 +397,8 @@ export const en = {
     keepGoing: 'Keep going!',
     tryAgain: "Let's try again! You can do it!",
     nextLetter: 'Next',
+    autoNextStep: 'Get ready to type...',
+    autoNextLesson: 'Moving to the next lesson...',
     finishActivity: 'Celebrate & Finish!',
     lessonFinishedTitle: 'Hooray! Activity Complete! 🎉',
     lessonFinishedSubtitle: 'You did an amazing job learning Tamil typing!',

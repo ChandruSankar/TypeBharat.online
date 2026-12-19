@@ -176,6 +176,16 @@ export default function VisionPage() {
                 {renderFormattedText(p)}
               </p>
             ))}
+
+            <blockquote
+              className="mt-6 pl-4 border-l-2 italic text-base sm:text-lg font-script"
+              style={{
+                borderColor: 'var(--brand-primary)',
+                color: 'var(--text-primary)',
+              }}
+            >
+              {content.founderLetter.highlightQuote}
+            </blockquote>
           </div>
 
           {/* AI & Open Source */}
@@ -193,17 +203,6 @@ export default function VisionPage() {
               </p>
             ))}
           </div>
-
-          {/* Closing Note */}
-          <blockquote
-            className="mt-8 pl-4 border-l-2 italic text-base sm:text-lg font-script"
-            style={{
-              borderColor: 'var(--brand-primary)',
-              color: 'var(--text-primary)',
-            }}
-          >
-            {content.founderLetter.highlightQuote}
-          </blockquote>
 
           {/* Sign-off */}
           <footer className="pt-8 mt-8 border-t flex flex-col items-end text-right space-y-1" style={{ borderColor: 'var(--border-subtle)' }}>

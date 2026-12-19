@@ -69,6 +69,7 @@ export const ta: TranslationDictionary = {
     dashboard: 'முன்னேற்றம்',
     privacy: 'தனியுரிமைக் கொள்கை',
     github: 'GitHub',
+    buyMeAChai: 'தேநீர் வாங்கித் தாருங்கள்',
   },
   home: {
     advisoryPrefix: 'கணினிப் பரிந்துரை: ',
@@ -398,6 +399,8 @@ export const ta: TranslationDictionary = {
     keepGoing: 'தொடர்ந்து செய்யுங்கள்!',
     tryAgain: 'மீண்டும் முயற்சிக்கவும்! உங்களால் முடியும்!',
     nextLetter: 'அடுத்து',
+    autoNextStep: 'தட்டச்சு செய்யத் தயாராகுங்கள்...',
+    autoNextLesson: 'அடுத்த பாடத்திற்குச் செல்கிறது...',
     finishActivity: 'கொண்டாடுவோம்!',
     lessonFinishedTitle: 'வாழ்த்துகள்! பயிற்சி முடிந்தது! 🎉',
     lessonFinishedSubtitle: 'தமிழ் தட்டச்சை அருமையாகக் கற்றுக்கொண்டு வருகிறீர்கள்!',

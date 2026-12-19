@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { NavLink, Outlet, createBrowserRouter, RouterProvider, useLocation } from 'react-router-dom';
-import { BookOpen, Keyboard, BarChart3, LogIn, LogOut, Moon, Sun, Menu, X, Quote, Sparkles, User, Github } from 'lucide-react';
+import { BookOpen, Keyboard, BarChart3, LogIn, LogOut, Moon, Sun, Menu, X, Quote, Sparkles, User, Github, Coffee } from 'lucide-react';
 import { Providers } from './providers';
 import { appRouteChildren } from './routes';
 import { RouteErrorBoundary } from '@shared/components/RouteErrorBoundary';
@@ -13,6 +13,7 @@ import { SiteLanguageSelector } from '@shared/components/SiteLanguageSelector';
 import { SoundSettingsControl } from '@shared/components/SoundSettingsControl';
 
 const GITHUB_REPO_URL = 'https://github.com/mahadevansk/TypeBharat.online';
+const BUY_ME_A_CHAI_URL = 'https://buymeachai.in/maduraimahadevan';
 
 // ─── Theme Management ────────────────────────────────────────────────────────
 
@@ -283,6 +284,20 @@ function Shell() {
               >
                 <Github size={14} aria-hidden="true" />
                 <span>{t('footer.github')}</span>
+              </a>
+              <a
+                href={BUY_ME_A_CHAI_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-xs font-medium transition-opacity hover:opacity-85"
+                style={{
+                  borderColor: 'var(--border-default)',
+                  backgroundColor: 'var(--bg-surface)',
+                  color: 'var(--text-primary)',
+                }}
+              >
+                <Coffee size={13} style={{ color: 'var(--brand-primary)' }} aria-hidden="true" />
+                <span className="font-script">{t('footer.buyMeAChai')}</span>
               </a>
             </div>
           </div>
