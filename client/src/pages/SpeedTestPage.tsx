@@ -167,7 +167,7 @@ export default function SpeedTestPage() {
 
   // ── onComplete callback — fires when time expires ──
   const handleComplete = useCallback(
-    async (wpm: number, accuracy: number, typed: string) => {
+    async (wpm: number, accuracy: number) => {
       setIsFinished(true);
       if (timerRef.current) clearInterval(timerRef.current);
 
@@ -178,7 +178,6 @@ export default function SpeedTestPage() {
       await save({
         wpm,
         accuracy,
-        text_typed: typed,
         duration_seconds: actualDuration,
         mode: 'speed_test_timed',
         language: activeLanguage.code,
@@ -250,14 +249,14 @@ export default function SpeedTestPage() {
 
       if (remaining <= 0) {
         if (timerRef.current) clearInterval(timerRef.current);
-        handleComplete(stats.wpm, stats.accuracy, typedText);
+        handleComplete(stats.wpm, stats.accuracy);
       }
     }, 250);
 
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
     };
-  }, [isStarted, isFinished, selectedDuration, stats.wpm, stats.accuracy, typedText, handleComplete]);
+  }, [isStarted, isFinished, selectedDuration, stats.wpm, stats.accuracy, handleComplete]);
 
   // Duration change handler
   const handleDurationChange = (duration: SpeedTestDuration) => {

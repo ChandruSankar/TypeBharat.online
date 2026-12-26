@@ -69,7 +69,7 @@ export const ta: TranslationDictionary = {
     dashboard: 'முன்னேற்றம்',
     privacy: 'தனியுரிமைக் கொள்கை',
     github: 'GitHub',
-    buyMeAChai: 'தேநீர் வாங்கித் தாருங்கள்',
+    buyMeAChai: 'எனக்கு தேநீர் வாங்கித் தாருங்கள்',
   },
   home: {
     advisoryPrefix: 'கணினிப் பரிந்துரை: ',

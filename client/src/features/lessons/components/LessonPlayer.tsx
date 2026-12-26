@@ -195,7 +195,6 @@ export const LessonPlayer: React.FC<LessonPlayerProps> = ({
         duration_seconds: durationSeconds,
         mode: 'lesson',
         language: 'ta',
-        text_typed: typedText,
       });
     }
   }, [
